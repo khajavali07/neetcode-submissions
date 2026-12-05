@@ -77,6 +77,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/khajavali07/neetcode-submissions/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/khajavali07/neetcode-submissions/tree/master/0055-jump-game) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/khajavali07/neetcode-submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Two Pointers
 |  |
@@ -91,4 +92,9 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/khajavali07/neetcode-submissions/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/khajavali07/neetcode-submissions/tree/master/0055-jump-game) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/khajavali07/neetcode-submissions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
